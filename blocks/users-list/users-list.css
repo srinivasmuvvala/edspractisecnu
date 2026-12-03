@@ -1,0 +1,63 @@
+.users-list .users-list-items {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.users-list .users-list-card {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  padding: 16px;
+  border: 1px solid #dadada;
+  background-color: var(--background-color);
+}
+
+.users-list .users-list-photo {
+  flex: none;
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  object-fit: cover;
+  background-color: var(--light-color);
+}
+
+.users-list .users-list-body {
+  min-width: 0;
+  font-size: var(--body-font-size-xs);
+  overflow-wrap: anywhere;
+}
+
+.users-list .users-list-body p {
+  margin: 0;
+}
+
+.users-list .users-list-body :empty {
+  display: none;
+}
+
+.users-list .users-list-name {
+  margin: 0 0 4px;
+  font-size: var(--heading-font-size-xs);
+}
+
+.users-list .users-list-company {
+  font-weight: 700;
+}
+
+.users-list .users-list-username {
+  color: var(--dark-color);
+}
+
+.users-list .users-list-address {
+  margin-top: 8px;
+  color: var(--dark-color);
+}
+
+.users-list .users-list-message {
+  margin: 0;
+  text-align: center;
+}
